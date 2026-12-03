@@ -33,7 +33,7 @@
     "hugeicons-react": "^0.4.0",
     "lucide-react": "^1.27.0",
     "motion": "^12.43.0",
-    "next": "16.2.12",
+    "next": "16.5.0",
     "react": "19.2.4",
     "react-dom": "19.2.4",
     "react-markdown": "^10.1.0",
@@ -58,7 +58,7 @@
     "bun-types": "^1.4.2",
     "drizzle-kit": "^0.31.11",
     "eslint": "^9",
-    "eslint-config-next": "16.2.12",
+    "eslint-config-next": "16.5.0",
     "tailwindcss": "^4",
     "typescript": "^5"
   },
